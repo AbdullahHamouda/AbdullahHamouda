@@ -1,11 +1,11 @@
-# Hi there 👋, I'm Abdullah Hamouda
+# Hi there , I'm Abdullah Hamouda
 
-### 🛠️ Dedicated Backend Developer
+###  Dedicated Backend Developer
 I specialize in building scalable server-side applications, API architecture, and backend automation.
 
 ---
 
-### 🚀 Technical Expertise
+###  Technical Expertise
 
 | Category | Tools & Technologies |
 | :--- | :--- |
@@ -16,7 +16,7 @@ I specialize in building scalable server-side applications, API architecture, an
 
 ---
 
-### ⚙️ Backend Focus Area
+###  Backend Focus Area
 * **API Development:** Crafting secure and efficient RESTful APIs using Laravel & Express.
 * **Process Management:** Ensuring high availability for Node.js services using **PM2**.
 * **Messaging Solutions:** Expert in integrating **WhatsApp API** for OTP and automated notification systems.
@@ -24,7 +24,7 @@ I specialize in building scalable server-side applications, API architecture, an
 
 ---
 
-### 📊 Backend Coding Activity
+###  Backend Coding Activity
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AbdullahHamouda&show_icons=true&theme=tokyonight&rank_icon=github" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahHamouda&layout=compact&theme=tokyonight&hide_langs_below=1" />
@@ -32,7 +32,7 @@ I specialize in building scalable server-side applications, API architecture, an
 
 ---
 
-### 🤝 Let's Connect
+###  Let's Connect
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">](https://linkedin.com/in/YOUR_LINKEDIN_USER)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0078D6&height=20&section=footer" width="100%"/>
